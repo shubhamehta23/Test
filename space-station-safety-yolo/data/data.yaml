@@ -1,0 +1,12 @@
+path: /workspace/space-station-safety-yolo/data/dataset
+train: train/images
+val: val/images
+test: test/images
+names:
+  - Oxygen Tank
+  - Nitrogen Tank
+  - First Aid Box
+  - Fire Alarm
+  - Safety Switch Panel
+  - Emergency Phone
+  - Fire Extinguisher
