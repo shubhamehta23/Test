@@ -1,0 +1,15 @@
+# Training configuration for Ultralytics YOLO
+model: yolov8n.pt  # backbone + head
+imgsz: 640
+epochs: 50
+batch: 16
+device: cpu  # set to '0' to use first GPU if available
+project: runs
+name: yolo-safety
+workers: 4
+seed: 42
+patience: 20
+optimizer: auto
+lr0: 0.01
+# dataset yaml path
+data: data/data.yaml
